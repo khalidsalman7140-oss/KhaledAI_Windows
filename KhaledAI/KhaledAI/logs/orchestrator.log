@@ -1,0 +1,65 @@
+2026-10-02 09:38:23 | KhaledAI.orchestrator | INFO | Orchestrator initialized
+2026-10-02 09:38:24 | KhaledAI.orchestrator | INFO | Orchestrator started (voice listener=True, Telegram=False)
+2026-10-02 09:38:44 | KhaledAI.orchestrator | WARNING | EMERGENCY STOP ACTIVATED
+2026-10-02 09:48:20 | KhaledAI.orchestrator | INFO | Orchestrator stopped
+2026-10-02 09:49:13 | KhaledAI.orchestrator | INFO | Orchestrator initialized
+2026-10-02 09:49:15 | KhaledAI.orchestrator | INFO | Orchestrator started (voice listener=True, Telegram=True)
+2026-10-02 09:50:11 | KhaledAI.orchestrator | INFO | System sleeping
+2026-10-02 09:50:16 | KhaledAI.orchestrator | INFO | System sleeping
+2026-10-02 09:50:18 | KhaledAI.orchestrator | INFO | System sleeping
+2026-10-02 09:50:39 | KhaledAI.orchestrator | INFO | System woke up by system
+2026-10-02 09:53:39 | KhaledAI.orchestrator | INFO | Orchestrator stopped
+2026-10-02 09:54:26 | KhaledAI.orchestrator | INFO | Orchestrator initialized
+2026-10-02 09:54:28 | KhaledAI.orchestrator | INFO | Orchestrator started (voice listener=True, Telegram=True)
+2026-10-02 09:54:44 | KhaledAI.orchestrator | INFO | System sleeping
+2026-10-02 09:54:57 | KhaledAI.orchestrator | INFO | System sleeping
+2026-10-02 09:55:43 | KhaledAI.orchestrator | INFO | Orchestrator initialized
+2026-10-02 09:55:45 | KhaledAI.orchestrator | INFO | Orchestrator started (voice listener=True, Telegram=True)
+2026-10-02 09:55:56 | KhaledAI.orchestrator | INFO | System sleeping
+2026-10-02 09:56:17 | KhaledAI.orchestrator | INFO | System sleeping
+2026-10-02 09:56:38 | KhaledAI.orchestrator | INFO | System sleeping
+2026-10-02 09:57:06 | KhaledAI.orchestrator | INFO | System sleeping
+2026-10-02 09:57:22 | KhaledAI.orchestrator | INFO | System sleeping
+2026-10-02 09:57:37 | KhaledAI.orchestrator | INFO | System sleeping
+2026-10-02 09:57:57 | KhaledAI.orchestrator | INFO | System sleeping
+2026-10-02 09:58:16 | KhaledAI.orchestrator | INFO | System sleeping
+2026-10-02 09:58:30 | KhaledAI.orchestrator | INFO | System sleeping
+2026-10-02 10:24:26 | KhaledAI.orchestrator | INFO | Orchestrator initialized
+2026-10-02 10:24:28 | KhaledAI.orchestrator | INFO | Orchestrator started (voice listener=True, Telegram=True)
+2026-10-02 10:24:38 | KhaledAI.orchestrator | INFO | System sleeping
+2026-10-02 10:24:52 | KhaledAI.orchestrator | INFO | System sleeping
+2026-10-02 10:25:20 | KhaledAI.orchestrator | INFO | System sleeping
+2026-10-02 10:25:36 | KhaledAI.orchestrator | INFO | System sleeping
+2026-10-02 10:25:57 | KhaledAI.orchestrator | INFO | System sleeping
+2026-10-02 10:26:12 | KhaledAI.orchestrator | INFO | System sleeping
+2026-10-02 10:26:51 | KhaledAI.orchestrator | INFO | System sleeping
+2026-10-02 10:26:55 | KhaledAI.orchestrator | INFO | System sleeping
+2026-10-02 10:27:55 | KhaledAI.orchestrator | INFO | System sleeping
+2026-10-02 10:28:13 | KhaledAI.orchestrator | INFO | System sleeping
+2026-10-02 10:28:45 | KhaledAI.orchestrator | INFO | System sleeping
+2026-10-02 10:29:20 | KhaledAI.orchestrator | INFO | System sleeping
+2026-10-02 10:29:42 | KhaledAI.orchestrator | INFO | System sleeping
+2026-10-02 10:30:12 | KhaledAI.orchestrator | INFO | System sleeping
+2026-10-02 10:30:17 | KhaledAI.orchestrator | INFO | System sleeping
+2026-10-02 10:30:25 | KhaledAI.orchestrator | INFO | System sleeping
+2026-10-02 10:36:10 | KhaledAI.orchestrator | INFO | System sleeping
+2026-10-02 10:41:38 | KhaledAI.orchestrator | INFO | System sleeping
+2026-10-02 10:42:30 | KhaledAI.orchestrator | INFO | Orchestrator stopped
+2026-10-02 10:44:13 | KhaledAI.orchestrator | INFO | Orchestrator initialized
+2026-10-02 10:44:16 | KhaledAI.orchestrator | INFO | Orchestrator started (voice listener=True, Telegram=True)
+2026-10-02 10:46:21 | KhaledAI.orchestrator | INFO | System woke up by system
+2026-10-02 10:46:24 | KhaledAI.orchestrator | INFO | System sleeping
+2026-10-02 10:51:42 | KhaledAI.orchestrator | INFO | System sleeping
+2026-10-02 10:57:32 | KhaledAI.orchestrator | INFO | Orchestrator stopped
+2026-10-02 12:00:46 | KhaledAI.orchestrator | INFO | Orchestrator initialized
+2026-10-02 12:00:46 | KhaledAI.orchestrator | INFO | Orchestrator started (voice listener=True, Telegram=False)
+2026-10-12 23:02:33 | KhaledAI.orchestrator | INFO | Orchestrator initialized
+2026-10-12 23:02:33 | KhaledAI.orchestrator | INFO | Orchestrator started (voice listener=True, Telegram=False)
+2026-10-12 23:04:09 | KhaledAI.orchestrator | INFO | System sleeping
+2026-10-12 23:04:09 | KhaledAI.orchestrator | INFO | System sleeping
+2026-10-12 23:08:03 | KhaledAI.orchestrator | INFO | System sleeping
+2026-10-12 23:08:11 | KhaledAI.orchestrator | INFO | System sleeping
+2026-10-12 23:08:13 | KhaledAI.orchestrator | INFO | System sleeping
+2026-10-12 23:08:16 | KhaledAI.orchestrator | INFO | System sleeping
+2026-10-12 23:08:17 | KhaledAI.orchestrator | INFO | System sleeping
+2026-10-12 23:08:20 | KhaledAI.orchestrator | INFO | System sleeping

@@ -1,0 +1,59 @@
+2026-10-02 09:38:22 | KhaledAI.camera_service | INFO | Camera Service initialized
+2026-10-02 09:38:47 | KhaledAI.camera_service | INFO | Camera opened successfully
+2026-10-02 09:38:47 | KhaledAI.camera_service | INFO | Photo saved: D:\KhaledAI_Windows\photos\photo_20261002_093847.jpg
+2026-10-02 09:38:47 | KhaledAI.camera_service | INFO | Camera released
+2026-10-02 09:39:18 | KhaledAI.camera_service | INFO | Camera opened successfully
+2026-10-02 09:39:18 | KhaledAI.camera_service | INFO | Photo saved: D:\KhaledAI_Windows\photos\photo_20261002_093918.jpg
+2026-10-02 09:39:18 | KhaledAI.camera_service | INFO | Camera released
+2026-10-02 09:39:20 | KhaledAI.camera_service | INFO | Camera opened successfully
+2026-10-02 09:39:20 | KhaledAI.camera_service | INFO | Photo saved: D:\KhaledAI_Windows\photos\photo_20261002_093920.jpg
+2026-10-02 09:39:21 | KhaledAI.camera_service | INFO | Camera released
+2026-10-02 09:39:21 | KhaledAI.camera_service | INFO | Camera opened successfully
+2026-10-02 09:39:21 | KhaledAI.camera_service | INFO | Started video recording: D:\KhaledAI_Windows\recordings\video_20261002_093921.avi
+2026-10-02 09:39:42 | KhaledAI.camera_service | INFO | Camera released
+2026-10-02 09:41:37 | KhaledAI.camera_service | INFO | Camera opened successfully
+2026-10-02 09:41:37 | KhaledAI.camera_service | INFO | Photo saved: D:\KhaledAI_Windows\photos\photo_20261002_094137.jpg
+2026-10-02 09:41:37 | KhaledAI.camera_service | INFO | Camera released
+2026-10-02 09:43:51 | KhaledAI.camera_service | INFO | Camera opened successfully
+2026-10-02 09:43:51 | KhaledAI.camera_service | INFO | Started video recording: D:\KhaledAI_Windows\recordings\video_20261002_094351.avi
+2026-10-02 09:44:21 | KhaledAI.camera_service | INFO | Camera released
+2026-10-02 09:49:13 | KhaledAI.camera_service | INFO | Camera Service initialized
+2026-10-02 09:49:43 | KhaledAI.camera_service | INFO | Camera opened successfully
+2026-10-02 09:49:43 | KhaledAI.camera_service | INFO | Photo saved: D:\KhaledAI_Windows\photos\photo_20261002_094943.jpg
+2026-10-02 09:49:43 | KhaledAI.camera_service | INFO | Camera released
+2026-10-02 09:54:25 | KhaledAI.camera_service | INFO | Camera Service initialized
+2026-10-02 09:55:16 | KhaledAI.camera_service | INFO | Camera opened successfully
+2026-10-02 09:55:16 | KhaledAI.camera_service | INFO | Started video recording: D:\KhaledAI_Windows\recordings\video_20261002_095516.avi
+2026-10-02 09:55:16 | KhaledAI.camera_service | ERROR | Recording error: Unknown C++ exception from OpenCV code
+2026-10-02 09:55:42 | KhaledAI.camera_service | INFO | Camera Service initialized
+2026-10-02 10:24:26 | KhaledAI.camera_service | INFO | Camera Service initialized
+2026-10-02 10:27:36 | KhaledAI.camera_service | INFO | Camera opened successfully
+2026-10-02 10:27:36 | KhaledAI.camera_service | INFO | Started video recording: D:\KhaledAI_Windows\recordings\video_20261002_102736.avi
+2026-10-02 10:27:46 | KhaledAI.camera_service | INFO | Camera released
+2026-10-02 10:27:50 | KhaledAI.camera_service | INFO | Camera opened successfully
+2026-10-02 10:27:50 | KhaledAI.camera_service | INFO | Photo saved: D:\KhaledAI_Windows\photos\photo_20261002_102750.jpg
+2026-10-02 10:27:50 | KhaledAI.camera_service | INFO | Camera released
+2026-10-02 10:27:57 | KhaledAI.camera_service | INFO | Camera opened successfully
+2026-10-02 10:27:57 | KhaledAI.camera_service | INFO | Photo saved: D:\KhaledAI_Windows\photos\photo_20261002_102757.jpg
+2026-10-02 10:27:57 | KhaledAI.camera_service | INFO | Camera released
+2026-10-02 10:30:20 | KhaledAI.camera_service | INFO | Camera opened successfully
+2026-10-02 10:30:21 | KhaledAI.camera_service | INFO | Photo saved: D:\KhaledAI_Windows\photos\photo_20261002_103021.jpg
+2026-10-02 10:30:21 | KhaledAI.camera_service | INFO | Camera released
+2026-10-02 10:40:36 | KhaledAI.camera_service | INFO | Camera opened successfully
+2026-10-02 10:40:36 | KhaledAI.camera_service | INFO | Started video recording: D:\KhaledAI_Windows\recordings\video_20261002_104036.avi
+2026-10-02 10:40:56 | KhaledAI.camera_service | INFO | Camera released
+2026-10-02 10:41:22 | KhaledAI.camera_service | INFO | Camera opened successfully
+2026-10-02 10:41:22 | KhaledAI.camera_service | INFO | Photo saved: D:\KhaledAI_Windows\photos\photo_20261002_104122.jpg
+2026-10-02 10:41:22 | KhaledAI.camera_service | INFO | Camera released
+2026-10-02 10:44:13 | KhaledAI.camera_service | INFO | Camera Service initialized
+2026-10-02 12:00:46 | KhaledAI.camera_service | INFO | Camera Service initialized
+2026-10-12 23:02:32 | KhaledAI.camera_service | INFO | Camera Service initialized
+2026-10-12 23:04:40 | KhaledAI.camera_service | INFO | Camera opened successfully
+2026-10-12 23:04:40 | KhaledAI.camera_service | INFO | Photo saved: D:\KhaledAI_Windows\photos\photo_20261012_230440.jpg
+2026-10-12 23:04:40 | KhaledAI.camera_service | INFO | Camera released
+2026-10-12 23:08:15 | KhaledAI.camera_service | INFO | Camera opened successfully
+2026-10-12 23:08:15 | KhaledAI.camera_service | INFO | Photo saved: D:\KhaledAI_Windows\photos\photo_20261012_230815.jpg
+2026-10-12 23:08:15 | KhaledAI.camera_service | INFO | Camera released
+2026-10-12 23:08:33 | KhaledAI.camera_service | INFO | Camera opened successfully
+2026-10-12 23:08:33 | KhaledAI.camera_service | INFO | Started video recording: D:\KhaledAI_Windows\recordings\video_20261012_230833.avi
+2026-10-12 23:08:59 | KhaledAI.camera_service | INFO | Camera released

@@ -1,0 +1,39 @@
+2026-10-02 09:38:23 | KhaledAI.windows_controller | INFO | Windows Controller initialized
+2026-10-02 09:41:56 | KhaledAI.windows_controller | INFO | Opening application: explorer
+2026-10-02 09:41:56 | KhaledAI.windows_controller | ERROR | Application process exited immediately: explorer
+2026-10-02 09:42:57 | KhaledAI.windows_controller | ERROR | Screenshot error: [Errno 2] No such file or directory: 'D:\\KhaledAI_Windows\\KhaledAI\\KhaledAI\\screenshots\\screenshot_20261002_094257.png'
+2026-10-02 09:49:13 | KhaledAI.windows_controller | INFO | Windows Controller initialized
+2026-10-02 09:50:10 | KhaledAI.windows_controller | INFO | Opening application: notepad
+2026-10-02 09:50:10 | KhaledAI.windows_controller | INFO | Application process started
+2026-10-02 09:50:17 | KhaledAI.windows_controller | INFO | Opening application: chrome
+2026-10-02 09:50:17 | KhaledAI.windows_controller | INFO | Application process started
+2026-10-02 09:54:26 | KhaledAI.windows_controller | INFO | Windows Controller initialized
+2026-10-02 09:54:55 | KhaledAI.windows_controller | INFO | Opening application: chrome
+2026-10-02 09:54:56 | KhaledAI.windows_controller | INFO | Application process started
+2026-10-02 09:55:43 | KhaledAI.windows_controller | INFO | Windows Controller initialized
+2026-10-02 09:56:16 | KhaledAI.windows_controller | INFO | Opening application: chrome
+2026-10-02 09:56:16 | KhaledAI.windows_controller | INFO | Application process started
+2026-10-02 10:24:26 | KhaledAI.windows_controller | INFO | Windows Controller initialized
+2026-10-02 10:24:51 | KhaledAI.windows_controller | INFO | Opening application: chrome
+2026-10-02 10:24:51 | KhaledAI.windows_controller | INFO | Application process started
+2026-10-02 10:25:18 | KhaledAI.windows_controller | INFO | Opening application: explorer
+2026-10-02 10:25:18 | KhaledAI.windows_controller | ERROR | Application process exited immediately: explorer
+2026-10-02 10:25:35 | KhaledAI.windows_controller | INFO | Opening application: https://x.com
+2026-10-02 10:29:41 | KhaledAI.windows_controller | ERROR | Screenshot error: [Errno 2] No such file or directory: 'D:\\KhaledAI_Windows\\KhaledAI\\KhaledAI\\screenshots\\screenshot_20261002_102941.png'
+2026-10-02 10:30:16 | KhaledAI.windows_controller | ERROR | Screenshot error: [Errno 2] No such file or directory: 'D:\\KhaledAI_Windows\\KhaledAI\\KhaledAI\\screenshots\\screenshot_20261002_103016.png'
+2026-10-02 10:36:04 | KhaledAI.windows_controller | INFO | Opening application: chrome
+2026-10-02 10:36:05 | KhaledAI.windows_controller | INFO | Application process started
+2026-10-02 10:36:09 | KhaledAI.windows_controller | ERROR | Screenshot error: [Errno 2] No such file or directory: 'D:\\KhaledAI_Windows\\KhaledAI\\KhaledAI\\screenshots\\screenshot_20261002_103609.png'
+2026-10-02 10:41:36 | KhaledAI.windows_controller | INFO | Opening application: notepad
+2026-10-02 10:41:37 | KhaledAI.windows_controller | INFO | Application process started
+2026-10-02 10:44:13 | KhaledAI.windows_controller | INFO | Windows Controller initialized
+2026-10-02 10:46:21 | KhaledAI.windows_controller | INFO | Opening application: النافذه
+2026-10-02 10:46:21 | KhaledAI.windows_controller | WARNING | Application is not a resolvable Windows executable
+2026-10-02 12:00:46 | KhaledAI.windows_controller | INFO | Windows Controller initialized
+2026-10-12 23:02:33 | KhaledAI.windows_controller | INFO | Windows Controller initialized
+2026-10-12 23:04:45 | KhaledAI.windows_controller | INFO | Opening application: explorer
+2026-10-12 23:04:45 | KhaledAI.windows_controller | ERROR | Application process exited immediately: explorer
+2026-10-12 23:06:10 | KhaledAI.windows_controller | ERROR | Screenshot error: [Errno 2] No such file or directory: 'D:\\KhaledAI_Windows\\KhaledAI\\KhaledAI\\screenshots\\screenshot_20261012_230610.png'
+2026-10-12 23:08:16 | KhaledAI.windows_controller | ERROR | Screenshot error: [Errno 2] No such file or directory: 'D:\\KhaledAI_Windows\\KhaledAI\\KhaledAI\\screenshots\\screenshot_20261012_230816.png'
+2026-10-12 23:08:19 | KhaledAI.windows_controller | INFO | Opening application: notepad
+2026-10-12 23:08:19 | KhaledAI.windows_controller | INFO | Application process started

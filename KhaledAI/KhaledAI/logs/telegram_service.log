@@ -1,0 +1,67 @@
+2026-10-02 09:38:23 | KhaledAI.telegram_service | INFO | Telegram Service initialized
+2026-10-02 09:38:24 | KhaledAI.telegram_service | ERROR | Telegram bot token not configured
+2026-10-02 09:39:10 | KhaledAI.telegram_service | INFO | Telegram service stopped
+2026-10-02 09:39:10 | KhaledAI.telegram_service | ERROR | Telegram bot token not configured
+2026-10-02 09:39:11 | KhaledAI.telegram_service | INFO | Telegram service stopped
+2026-10-02 09:39:11 | KhaledAI.telegram_service | ERROR | Telegram bot token not configured
+2026-10-02 09:39:12 | KhaledAI.telegram_service | INFO | Telegram service stopped
+2026-10-02 09:39:12 | KhaledAI.telegram_service | ERROR | Telegram bot token not configured
+2026-10-02 09:48:20 | KhaledAI.telegram_service | INFO | Telegram service stopped
+2026-10-02 09:49:13 | KhaledAI.telegram_service | INFO | Telegram Service initialized
+2026-10-02 09:49:15 | KhaledAI.telegram_service | INFO | Telegram bot started
+2026-10-02 09:49:44 | KhaledAI.telegram_service | ERROR | Send photo failed (BadRequest)
+2026-10-02 09:51:21 | KhaledAI.telegram_service | WARNING | Unauthorized Telegram user attempted access
+2026-10-02 09:51:23 | KhaledAI.telegram_service | WARNING | Unauthorized message from 7968637234
+2026-10-02 09:51:28 | KhaledAI.telegram_service | WARNING | Unauthorized Telegram user attempted access
+2026-10-02 09:51:28 | KhaledAI.telegram_service | WARNING | Unauthorized message from 7968637234
+2026-10-02 09:51:34 | KhaledAI.telegram_service | WARNING | Unauthorized Telegram user attempted access
+2026-10-02 09:51:35 | KhaledAI.telegram_service | WARNING | Unauthorized message from 7968637234
+2026-10-02 09:51:41 | KhaledAI.telegram_service | WARNING | Unauthorized Telegram user attempted access
+2026-10-02 09:51:42 | KhaledAI.telegram_service | WARNING | Unauthorized message from 7968637234
+2026-10-02 09:51:52 | KhaledAI.telegram_service | WARNING | Unauthorized Telegram user attempted access
+2026-10-02 09:51:54 | KhaledAI.telegram_service | WARNING | Unauthorized message from 7968637234
+2026-10-02 09:53:39 | KhaledAI.telegram_service | INFO | Telegram service stopped
+2026-10-02 09:54:26 | KhaledAI.telegram_service | INFO | Telegram Service initialized
+2026-10-02 09:54:28 | KhaledAI.telegram_service | INFO | Telegram bot started
+2026-10-02 09:54:42 | KhaledAI.telegram_service | INFO | Authorized Telegram command received
+2026-10-02 09:54:54 | KhaledAI.telegram_service | INFO | Authorized Telegram command received
+2026-10-02 09:55:08 | KhaledAI.telegram_service | INFO | Authorized Telegram command received
+2026-10-02 09:55:42 | KhaledAI.telegram_service | INFO | Telegram Service initialized
+2026-10-02 09:55:45 | KhaledAI.telegram_service | INFO | Telegram bot started
+2026-10-02 09:55:46 | KhaledAI.telegram_service | INFO | Authorized Telegram command received
+2026-10-02 09:56:14 | KhaledAI.telegram_service | INFO | Authorized Telegram command received
+2026-10-02 09:56:26 | KhaledAI.telegram_service | INFO | Authorized Telegram command received
+2026-10-02 09:57:02 | KhaledAI.telegram_service | INFO | Authorized Telegram command received
+2026-10-02 09:57:20 | KhaledAI.telegram_service | INFO | Authorized Telegram command received
+2026-10-02 09:57:34 | KhaledAI.telegram_service | INFO | Authorized Telegram command received
+2026-10-02 09:57:44 | KhaledAI.telegram_service | INFO | Authorized Telegram command received
+2026-10-02 09:58:08 | KhaledAI.telegram_service | INFO | Authorized Telegram command received
+2026-10-02 09:58:24 | KhaledAI.telegram_service | INFO | Authorized Telegram command received
+2026-10-02 10:24:26 | KhaledAI.telegram_service | INFO | Telegram Service initialized
+2026-10-02 10:24:28 | KhaledAI.telegram_service | INFO | Telegram bot started
+2026-10-02 10:24:36 | KhaledAI.telegram_service | INFO | Authorized Telegram command received
+2026-10-02 10:24:49 | KhaledAI.telegram_service | INFO | Authorized Telegram command received
+2026-10-02 10:25:16 | KhaledAI.telegram_service | INFO | Authorized Telegram command received
+2026-10-02 10:25:34 | KhaledAI.telegram_service | INFO | Authorized Telegram command received
+2026-10-02 10:25:51 | KhaledAI.telegram_service | INFO | Authorized Telegram command received
+2026-10-02 10:26:10 | KhaledAI.telegram_service | INFO | Authorized Telegram command received
+2026-10-02 10:26:20 | KhaledAI.telegram_service | INFO | Authorized Telegram command received
+2026-10-02 10:26:54 | KhaledAI.telegram_service | INFO | Authorized Telegram command received
+2026-10-02 10:27:24 | KhaledAI.telegram_service | INFO | Authorized Telegram command received
+2026-10-02 10:28:10 | KhaledAI.telegram_service | INFO | Authorized Telegram command received
+2026-10-02 10:28:30 | KhaledAI.telegram_service | INFO | Authorized Telegram command received
+2026-10-02 10:29:08 | KhaledAI.telegram_service | INFO | Telegram service stopped
+2026-10-02 10:29:10 | KhaledAI.telegram_service | INFO | Telegram bot started
+2026-10-02 10:29:13 | KhaledAI.telegram_service | INFO | Telegram service stopped
+2026-10-02 10:29:16 | KhaledAI.telegram_service | INFO | Telegram bot started
+2026-10-02 10:29:18 | KhaledAI.telegram_service | INFO | Authorized Telegram command received
+2026-10-02 10:29:35 | KhaledAI.telegram_service | INFO | Authorized Telegram command received
+2026-10-02 10:42:30 | KhaledAI.telegram_service | INFO | Telegram service stopped
+2026-10-02 10:44:13 | KhaledAI.telegram_service | INFO | Telegram Service initialized
+2026-10-02 10:44:16 | KhaledAI.telegram_service | INFO | Telegram bot started
+2026-10-02 10:51:37 | KhaledAI.telegram_service | INFO | Authorized Telegram command received
+2026-10-02 10:57:32 | KhaledAI.telegram_service | INFO | Telegram service stopped
+2026-10-02 12:00:46 | KhaledAI.telegram_service | INFO | Telegram Service initialized
+2026-10-02 12:00:46 | KhaledAI.telegram_service | ERROR | Telegram bot failed to start or stopped (NetworkError)
+2026-10-12 23:02:33 | KhaledAI.telegram_service | INFO | Telegram Service initialized
+2026-10-12 23:02:33 | KhaledAI.telegram_service | ERROR | Telegram bot failed to start or stopped (NetworkError)

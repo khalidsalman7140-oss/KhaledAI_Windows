@@ -1,0 +1,83 @@
+2026-10-02 09:38:21 | KhaledAI.command_engine | INFO | Command Engine initialized
+2026-10-02 09:49:12 | KhaledAI.command_engine | INFO | Command Engine initialized
+2026-10-02 09:50:10 | KhaledAI.command_engine | INFO | Parsing command: افتح المفكرة from gui
+2026-10-02 09:50:10 | KhaledAI.command_engine | INFO | Intent detected: open_app with confidence 0.85
+2026-10-02 09:50:15 | KhaledAI.command_engine | INFO | Parsing command: اكتب مرحبا بالعالم from gui
+2026-10-02 09:50:17 | KhaledAI.command_engine | INFO | Parsing command: افتح المتصفح from gui
+2026-10-02 09:50:17 | KhaledAI.command_engine | INFO | Intent detected: open_app with confidence 0.85
+2026-10-02 09:54:24 | KhaledAI.command_engine | INFO | Command Engine initialized
+2026-10-02 09:54:43 | KhaledAI.command_engine | INFO | Parsing command: ياخالد from telegram:7968637234
+2026-10-02 09:54:43 | KhaledAI.command_engine | INFO | Intent detected: wake with confidence 0.95
+2026-10-02 09:54:55 | KhaledAI.command_engine | INFO | Parsing command: افتح المتصفح from telegram:7968637234
+2026-10-02 09:54:55 | KhaledAI.command_engine | INFO | Intent detected: open_app with confidence 0.85
+2026-10-02 09:55:10 | KhaledAI.command_engine | INFO | Parsing command: سجل الفيديو from telegram:7968637234
+2026-10-02 09:55:41 | KhaledAI.command_engine | INFO | Command Engine initialized
+2026-10-02 09:55:46 | KhaledAI.command_engine | INFO | Parsing command: ادخل المذكرة from telegram:7968637234
+2026-10-02 09:56:16 | KhaledAI.command_engine | INFO | Parsing command: افتح المتصفح from telegram:7968637234
+2026-10-02 09:56:16 | KhaledAI.command_engine | INFO | Intent detected: open_app with confidence 0.85
+2026-10-02 09:56:27 | KhaledAI.command_engine | INFO | Parsing command: أغلق النافذه from telegram:7968637234
+2026-10-02 09:57:05 | KhaledAI.command_engine | INFO | Parsing command: ارفع الصوت from telegram:7968637234
+2026-10-02 09:57:05 | KhaledAI.command_engine | INFO | Intent detected: volume_up with confidence 0.95
+2026-10-02 09:57:21 | KhaledAI.command_engine | INFO | Parsing command: ارفع الصوت كامل from telegram:7968637234
+2026-10-02 09:57:21 | KhaledAI.command_engine | INFO | Intent detected: volume_up with confidence 0.85
+2026-10-02 09:57:35 | KhaledAI.command_engine | INFO | Parsing command: ارفع الصوت from telegram:7968637234
+2026-10-02 09:57:35 | KhaledAI.command_engine | INFO | Intent detected: volume_up with confidence 0.95
+2026-10-02 09:57:45 | KhaledAI.command_engine | INFO | Parsing command: أغلق الفيديو from telegram:7968637234
+2026-10-02 09:58:10 | KhaledAI.command_engine | INFO | Parsing command: أغلق النافذة from telegram:7968637234
+2026-10-02 09:58:25 | KhaledAI.command_engine | INFO | Parsing command: أغلق النافذة from telegram:7968637234
+2026-10-02 10:24:25 | KhaledAI.command_engine | INFO | Command Engine initialized
+2026-10-02 10:24:37 | KhaledAI.command_engine | INFO | Parsing command: ياخالد تلكم صوت from telegram:7968637234
+2026-10-02 10:24:37 | KhaledAI.command_engine | INFO | Intent detected: wake with confidence 0.85
+2026-10-02 10:24:51 | KhaledAI.command_engine | INFO | Parsing command: افتح المتصفح from telegram:7968637234
+2026-10-02 10:24:51 | KhaledAI.command_engine | INFO | Intent detected: open_app with confidence 0.85
+2026-10-02 10:25:18 | KhaledAI.command_engine | INFO | Parsing command: ادخل إلى الملفات وفتح مجلد معاوية وفتح الحلقة الأولى from telegram:7968637234
+2026-10-02 10:25:18 | KhaledAI.command_engine | INFO | Intent detected: open_app with confidence 0.85
+2026-10-02 10:25:35 | KhaledAI.command_engine | INFO | Parsing command: افتح الاكسل from telegram:7968637234
+2026-10-02 10:25:35 | KhaledAI.command_engine | INFO | Intent detected: open_app with confidence 0.85
+2026-10-02 10:25:56 | KhaledAI.command_engine | INFO | Parsing command: افتح الماوس from telegram:7968637234
+2026-10-02 10:25:56 | KhaledAI.command_engine | INFO | Intent detected: hand_control_start with confidence 0.95
+2026-10-02 10:26:11 | KhaledAI.command_engine | INFO | Parsing command: اغلق النافذه المتصفح from telegram:7968637234
+2026-10-02 10:26:11 | KhaledAI.command_engine | INFO | Intent detected: close_window with confidence 0.85
+2026-10-02 10:26:22 | KhaledAI.command_engine | INFO | Parsing command: سجل الفيديو from telegram:7968637234
+2026-10-02 10:26:54 | KhaledAI.command_engine | INFO | Parsing command: سجل الشاشة from telegram:7968637234
+2026-10-02 10:26:54 | KhaledAI.command_engine | INFO | Intent detected: screen_record with confidence 0.95
+2026-10-02 10:27:26 | KhaledAI.command_engine | INFO | Parsing command: انت تفهمني ايش الأشياء لي لايمكنك عملها from telegram:7968637234
+2026-10-02 10:28:12 | KhaledAI.command_engine | INFO | Parsing command: سجل الصوت from telegram:7968637234
+2026-10-02 10:28:12 | KhaledAI.command_engine | INFO | Intent detected: record_audio with confidence 0.95
+2026-10-02 10:28:32 | KhaledAI.command_engine | INFO | Parsing command: وقف الصوت ورسله هنا from telegram:7968637234
+2026-10-02 10:29:19 | KhaledAI.command_engine | INFO | Parsing command: ياخالد from telegram:7968637234
+2026-10-02 10:29:19 | KhaledAI.command_engine | INFO | Intent detected: wake with confidence 0.95
+2026-10-02 10:29:41 | KhaledAI.command_engine | INFO | Parsing command: خذ لقطة شاشة from telegram:7968637234
+2026-10-02 10:29:41 | KhaledAI.command_engine | INFO | Intent detected: screenshot with confidence 0.95
+2026-10-02 10:30:11 | KhaledAI.command_engine | INFO | Parsing command: ارفع الصوت from gui
+2026-10-02 10:30:11 | KhaledAI.command_engine | INFO | Intent detected: volume_up with confidence 0.95
+2026-10-02 10:30:16 | KhaledAI.command_engine | INFO | Parsing command: خذ لقطة شاشة from gui
+2026-10-02 10:30:16 | KhaledAI.command_engine | INFO | Intent detected: screenshot with confidence 0.95
+2026-10-02 10:30:19 | KhaledAI.command_engine | INFO | Parsing command: التقط صورة from gui
+2026-10-02 10:30:19 | KhaledAI.command_engine | INFO | Intent detected: take_photo with confidence 0.95
+2026-10-02 10:36:09 | KhaledAI.command_engine | INFO | Parsing command: خذ لقطة شاشة from gui
+2026-10-02 10:36:09 | KhaledAI.command_engine | INFO | Intent detected: screenshot with confidence 0.95
+2026-10-02 10:41:36 | KhaledAI.command_engine | INFO | Parsing command: افتح المفكرة from gui
+2026-10-02 10:41:36 | KhaledAI.command_engine | INFO | Intent detected: open_app with confidence 0.85
+2026-10-02 10:44:12 | KhaledAI.command_engine | INFO | Command Engine initialized
+2026-10-02 10:46:21 | KhaledAI.command_engine | INFO | Parsing command: الله عليك افتح النافذه from voice
+2026-10-02 10:46:21 | KhaledAI.command_engine | INFO | Intent detected: open_app with confidence 0.85
+2026-10-02 10:51:41 | KhaledAI.command_engine | INFO | Parsing command: افتح الملفات from telegram:7968637234
+2026-10-02 10:51:41 | KhaledAI.command_engine | INFO | Intent detected: open_file with confidence 0.85
+2026-10-02 12:00:44 | KhaledAI.command_engine | INFO | Command Engine initialized
+2026-10-12 23:02:31 | KhaledAI.command_engine | INFO | Command Engine initialized
+2026-10-12 23:04:08 | KhaledAI.command_engine | INFO | Parsing command: ارفع الصوت from gui
+2026-10-12 23:04:08 | KhaledAI.command_engine | INFO | Intent detected: volume_up with confidence 0.95
+2026-10-12 23:04:08 | KhaledAI.command_engine | INFO | Parsing command: ارفع الصوت from gui
+2026-10-12 23:04:08 | KhaledAI.command_engine | INFO | Intent detected: volume_up with confidence 0.95
+2026-10-12 23:08:02 | KhaledAI.command_engine | INFO | Parsing command: شغل الموسيقى from gui
+2026-10-12 23:08:02 | KhaledAI.command_engine | INFO | Intent detected: play_music with confidence 0.95
+2026-10-12 23:08:10 | KhaledAI.command_engine | INFO | Parsing command: ارفع الصوت from gui
+2026-10-12 23:08:10 | KhaledAI.command_engine | INFO | Intent detected: volume_up with confidence 0.95
+2026-10-12 23:08:12 | KhaledAI.command_engine | INFO | Parsing command: اكتب مرحبا بالعالم from gui
+2026-10-12 23:08:14 | KhaledAI.command_engine | INFO | Parsing command: التقط صورة from gui
+2026-10-12 23:08:14 | KhaledAI.command_engine | INFO | Intent detected: take_photo with confidence 0.95
+2026-10-12 23:08:16 | KhaledAI.command_engine | INFO | Parsing command: خذ لقطة شاشة from gui
+2026-10-12 23:08:16 | KhaledAI.command_engine | INFO | Intent detected: screenshot with confidence 0.95
+2026-10-12 23:08:19 | KhaledAI.command_engine | INFO | Parsing command: افتح المفكرة from gui
+2026-10-12 23:08:19 | KhaledAI.command_engine | INFO | Intent detected: open_app with confidence 0.85

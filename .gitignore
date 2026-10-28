@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+venv/
+.venv/
+env/
+
+# Data
+*.db
+*.sqlite
+
+# Media
+recordings/*
+screenshots/*
+photos/*
+!recordings/.gitkeep
+!screenshots/.gitkeep
+!photos/.gitkeep
+
+# Logs
+logs/*
+!logs/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp

@@ -1,0 +1,14 @@
+2026-10-02 09:38:23 | KhaledAI.ai_service | WARNING | Gemini API key not configured
+2026-10-02 09:49:13 | KhaledAI.ai_service | INFO | Gemini AI service initialized
+2026-10-02 09:54:26 | KhaledAI.ai_service | INFO | Gemini AI service initialized
+2026-10-02 09:55:43 | KhaledAI.ai_service | INFO | Gemini AI service initialized
+2026-10-02 09:55:50 | KhaledAI.ai_service | ERROR | AI understanding failed (ServerError)
+2026-10-02 09:55:55 | KhaledAI.ai_service | ERROR | Response generation failed (ServerError)
+2026-10-02 09:57:56 | KhaledAI.ai_service | ERROR | Response generation failed (ServerError)
+2026-10-02 10:24:26 | KhaledAI.ai_service | INFO | Gemini AI service initialized
+2026-10-02 10:26:40 | KhaledAI.ai_service | ERROR | AI understanding failed (ServerError)
+2026-10-02 10:27:54 | KhaledAI.ai_service | ERROR | Response generation failed (ServerError)
+2026-10-02 10:28:38 | KhaledAI.ai_service | ERROR | AI understanding failed (ServerError)
+2026-10-02 10:44:13 | KhaledAI.ai_service | INFO | Gemini AI service initialized
+2026-10-02 12:00:46 | KhaledAI.ai_service | INFO | Gemini AI service initialized
+2026-10-12 23:02:33 | KhaledAI.ai_service | INFO | Gemini AI service initialized
